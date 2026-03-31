@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "964324779978",
+    "project_id": "house-cook-maid-ddf7a",
+    "storage_bucket": "house-cook-maid-ddf7a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:964324779978:android:87e0d541a83541744f1133",
+        "android_client_info": {
+          "package_name": "com.example.house_cook_maid"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwBBw0aqqCn4MEWFdxkghO6lakcpqZIec"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
